@@ -82,7 +82,7 @@ These comparisons were used to identify basal transcriptional differences betwee
 
 The main analysis script is:
 
-scripts/SLC7A5_KO_RNAseq_analysis.R
+script/SLC7A5_KO_RNAseq_analysis.R
 
 ## Required R packages
 
